@@ -1,0 +1,1 @@
+Loosely based on https://github.com/alejandro-ao/mcp-fastapi-auth
